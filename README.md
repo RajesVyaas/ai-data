@@ -11,4 +11,4 @@ All content here is generic and contains no employer-confidential material.
 **AI & Data:** LLMs, Agentic AI, LangGraph, RAG, Prompt Engineering, GenAI, Python, Shell, Oracle, PostgreSQL, MySQL, MongoDB
 
 ## Author
-Rajesh Vyas
+Rajesh Vyas - https://www.linkedin.com/in/rajesvyaas/
